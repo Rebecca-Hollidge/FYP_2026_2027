@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ck3q47h5merga"]
+
+[ext_resource type="AudioStream" uid="uid://dhmrw333g2bhl" path="res://placeholder.mp3" id="1_kkdou"]
+
+[node name="main music" type="AudioStreamPlayer2D" unique_id=2132006061]
+stream = ExtResource("1_kkdou")
+volume_db = -4.86
+autoplay = true
+bus = &"music"

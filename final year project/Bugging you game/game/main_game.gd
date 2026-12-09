@@ -1,7 +1,7 @@
 extends Node2D
 
 
-@onready var main_char: Sprite2D = $main_char
+@onready var main_char: AnimatedSprite2D = $main_char
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

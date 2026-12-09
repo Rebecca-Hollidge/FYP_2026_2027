@@ -14,20 +14,20 @@ offset_right = 1155.0
 offset_bottom = 662.0
 
 [node name="background" type="Sprite2D" parent="." unique_id=1822968441]
-position = Vector2(579, 325.99997)
-scale = Vector2(0.33295324, 0.27096772)
+position = Vector2(1057.4999, 545.5)
+scale = Vector2(0.6342645, 0.44798383)
 texture = ExtResource("2_x20w2")
 
 [node name="book" type="Sprite2D" parent="." unique_id=1275117897]
-position = Vector2(534.5, 363.1875)
-scale = Vector2(0.2830673, 0.26386088)
+position = Vector2(1034, 640)
+scale = Vector2(0.39224628, 0.39556456)
 texture = ExtResource("3_wyya5")
 
 [node name="bug_book_back" type="TextureButton" parent="." unique_id=721695389]
-offset_left = 1000.0
-offset_top = -6.0
-offset_right = 1145.0
-offset_bottom = 126.0
+offset_left = 1722.0
+offset_top = -34.0
+offset_right = 2024.0
+offset_bottom = 267.0
 texture_normal = ExtResource("4_0te8y")
 texture_hover = ExtResource("4_lqmta")
 ignore_texture_size = true

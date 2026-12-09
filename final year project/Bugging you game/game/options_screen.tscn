@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c43c5fm0m1phi" path="res://options_screen.gd" id="1_ef0ns"]
 [ext_resource type="Texture2D" uid="uid://uit3nii3vapi" path="res://ART/settings-pinboard.png" id="1_ypl1d"]
+[ext_resource type="Texture2D" uid="uid://tgbhh8o8rw3h" path="res://bubbles-background.png" id="2_hx56x"]
 [ext_resource type="Texture2D" uid="uid://c83mi152sk8mt" path="res://leaf-purple.png" id="3_ef0ns"]
 [ext_resource type="Texture2D" uid="uid://bvd2nbjwsju8w" path="res://tape.png" id="4_hx56x"]
 [ext_resource type="Texture2D" uid="uid://bhf27yaibpqko" path="res://settings-pin.png" id="5_gleax"]
@@ -12,77 +13,84 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 49.0
+offset_bottom = 38.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ef0ns")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1017634277]
 layout_mode = 0
-offset_left = -3.0
-offset_top = -5.0
-offset_right = 1158.0
-offset_bottom = 653.0
+offset_left = -27.0
+offset_top = -19.0
+offset_right = 1962.0
+offset_bottom = 1121.0
+
+[node name="background" type="Sprite2D" parent="PanelContainer" unique_id=733377634]
+position = Vector2(1167, 651)
+scale = Vector2(0.6631059, 0.5540962)
+texture = ExtResource("2_hx56x")
 
 [node name="bulletboard" type="Sprite2D" parent="PanelContainer" unique_id=1881257799]
-position = Vector2(558, 368)
-scale = Vector2(0.43066406, 0.38232422)
+position = Vector2(1087, 629)
+scale = Vector2(0.8193359, 0.5969239)
 texture = ExtResource("1_ypl1d")
 
 [node name="backing" type="Sprite2D" parent="PanelContainer" unique_id=67755327]
-position = Vector2(580.00006, 418)
-scale = Vector2(0.17061003, 0.20564516)
+position = Vector2(1143, 706)
+scale = Vector2(0.3609606, 0.3643145)
 texture = ExtResource("3_ef0ns")
 
 [node name="sticker" type="Sprite2D" parent="PanelContainer" unique_id=849021945]
-position = Vector2(797.00006, 262)
-scale = Vector2(0.054077145, 0.048461925)
+position = Vector2(1619, 425)
+scale = Vector2(0.12860106, 0.08917236)
 texture = ExtResource("4_hx56x")
 
 [node name="sticker2" type="Sprite2D" parent="PanelContainer" unique_id=831216334]
-position = Vector2(352.00006, 507)
-scale = Vector2(0.054077145, 0.048461925)
+position = Vector2(660.00006, 837)
+scale = Vector2(0.10858153, 0.09405519)
 texture = ExtResource("4_hx56x")
 
 [node name="music_slider" type="HSlider" parent="." unique_id=1852965504]
 layout_mode = 0
-offset_left = 487.0
-offset_top = 317.0
-offset_right = 765.0
-offset_bottom = 333.0
+offset_left = 1032.0
+offset_top = 345.0
+offset_right = 1474.0
+offset_bottom = 800.0
 max_value = 1.0
 step = 0.0
 
 [node name="soundeffects_slider" type="HSlider" parent="." unique_id=747153238]
 layout_mode = 0
-offset_left = 487.0
-offset_top = 378.0
-offset_right = 765.0
-offset_bottom = 394.0
+offset_left = 1038.0
+offset_top = 659.0
+offset_right = 1474.0
+offset_bottom = 815.0
 max_value = 1.0
 step = 0.0
 
 [node name="Label" type="Label" parent="." unique_id=2070928486]
 layout_mode = 0
-offset_left = 395.0
-offset_top = 312.0
-offset_right = 1158.0
-offset_bottom = 335.0
+offset_left = 776.0
+offset_top = 561.0
+offset_right = 1539.0
+offset_bottom = 584.0
 text = "music"
 
 [node name="Label2" type="Label" parent="." unique_id=1374044724]
 layout_mode = 0
-offset_left = 372.0
-offset_top = 372.0
-offset_right = 1135.0
-offset_bottom = 395.0
+offset_left = 805.0
+offset_top = 713.0
+offset_right = 1076.0
+offset_bottom = 786.0
 text = "sound effects"
 
 [node name="back-icon" type="TextureButton" parent="." unique_id=1439804305]
 layout_mode = 0
-offset_left = 475.0
-offset_top = 102.0
-offset_right = 620.0
-offset_bottom = 233.0
+offset_left = 992.0
+offset_top = 194.0
+offset_right = 1246.0
+offset_bottom = 423.0
 texture_normal = ExtResource("5_gleax")
 texture_hover = ExtResource("6_8hhis")
 ignore_texture_size = true

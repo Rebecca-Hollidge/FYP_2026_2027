@@ -19,69 +19,69 @@
 script = ExtResource("1_bind5")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=775694332]
-offset_right = 1168.0
-offset_bottom = 660.0
+offset_right = 1970.0
+offset_bottom = 1131.0
 
 [node name="background" type="Sprite2D" parent="PanelContainer" unique_id=1499775692]
-position = Vector2(577, 326.00003)
-scale = Vector2(0.3349487, 0.2826613)
+position = Vector2(969, 565.00006)
+scale = Vector2(0.6462372, 0.48245966)
 texture = ExtResource("1_ut5kv")
 
 [node name="fightscreen" type="Sprite2D" parent="PanelContainer" unique_id=852391595]
-position = Vector2(544, 270.59375)
-scale = Vector2(0.35119727, 0.26081148)
+position = Vector2(1089, 393.99997)
+scale = Vector2(0.4861745, 0.3620779)
 texture = ExtResource("3_rigu0")
 
 [node name="card-holder" type="Sprite2D" parent="PanelContainer" unique_id=747254006]
-position = Vector2(381.00003, 558)
-scale = Vector2(0.24407159, 0.1905809)
+position = Vector2(726.00006, 929.9999)
+scale = Vector2(0.35591528, 0.29925814)
 texture = ExtResource("4_nti6g")
 
 [node name="card-exsample-1" type="Sprite2D" parent="PanelContainer" unique_id=276901626]
-position = Vector2(252, 476)
-scale = Vector2(0.07501129, 0.06453034)
+position = Vector2(834, 939)
+scale = Vector2(0.12002517, 0.100136265)
 texture = ExtResource("5_nti6g")
 
 [node name="card-exsample-2" type="Sprite2D" parent="PanelContainer" unique_id=1757642541]
-position = Vector2(165.00002, 559)
-scale = Vector2(0.07705643, 0.068436615)
+position = Vector2(510.00006, 951)
+scale = Vector2(0.10298134, 0.10306597)
 texture = ExtResource("6_7710i")
 
 [node name="card-exsample-3" type="Sprite2D" parent="PanelContainer" unique_id=1048846834]
-position = Vector2(376, 563)
-scale = Vector2(0.07473707, 0.06729932)
+position = Vector2(347, 807)
+scale = Vector2(0.10816933, 0.09859111)
 texture = ExtResource("7_inwjm")
 
 [node name="card-exsample-4" type="Sprite2D" parent="PanelContainer" unique_id=1720733427]
-position = Vector2(491.00003, 484)
-scale = Vector2(0.07598784, 0.065262735)
+position = Vector2(673.0471, 802.7928)
+scale = Vector2(0.11323525, 0.097858615)
 texture = ExtResource("8_0c34k")
 
 [node name="card-exsample-5" type="Sprite2D" parent="PanelContainer" unique_id=742899312]
-position = Vector2(612, 560)
-scale = Vector2(0.08068666, 0.07193172)
+position = Vector2(1050.0001, 811)
+scale = Vector2(0.11651521, 0.105301775)
 texture = ExtResource("9_53qap")
 
 [node name="text-bubble" type="Sprite2D" parent="PanelContainer" unique_id=1455130077]
-position = Vector2(930.99994, 163)
-scale = Vector2(0.107278794, 0.082716145)
+position = Vector2(1578, 251)
+scale = Vector2(0.14264376, 0.10412516)
 texture = ExtResource("10_7710i")
 
 [node name="snail-trail" type="Sprite2D" parent="PanelContainer" unique_id=1759716008]
-position = Vector2(918, 535)
-scale = Vector2(0.19766194, 0.13321732)
+position = Vector2(1600, 947.32324)
+scale = Vector2(0.29296878, 0.20280941)
 texture = ExtResource("10_dnygo")
 
 [node name="snail-trail2" type="Sprite2D" parent="PanelContainer" unique_id=795969215]
-position = Vector2(918, 535)
-scale = Vector2(0.19766194, 0.13321732)
+position = Vector2(1603, 953.14636)
+scale = Vector2(0.2926786, 0.18540393)
 texture = ExtResource("11_nti6g")
 
 [node name="bug-book" type="TextureButton" parent="." unique_id=924920786]
 offset_left = 26.0
 offset_top = 9.0
-offset_right = 216.0
-offset_bottom = 150.0
+offset_right = 376.0
+offset_bottom = 307.0
 texture_normal = ExtResource("10_upj1i")
 texture_hover = ExtResource("14_inwjm")
 ignore_texture_size = true

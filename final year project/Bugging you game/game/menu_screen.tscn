@@ -13,9 +13,10 @@
 
 [node name="menu_screen" type="Control" unique_id=1259987304]
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchor_right = 2.312
+anchor_bottom = 2.3170002
+offset_right = 0.57592773
+offset_bottom = 65.58386
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_iefc8")
@@ -23,46 +24,50 @@ script = ExtResource("2_gvolf")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1493807141]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchors_preset = -1
+anchor_right = 0.25800002
+anchor_bottom = 0.24300002
+offset_left = -34.0
+offset_top = -23.0
+offset_right = 922.579
+offset_bottom = 519.9896
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Bulletboard" type="Sprite2D" parent="PanelContainer" unique_id=179542465]
-position = Vector2(553, 366)
-scale = Vector2(0.5976563, 0.4266357)
+position = Vector2(1039, 642.00006)
+scale = Vector2(0.9419555, 0.6877136)
 texture = ExtResource("3_qjfvo")
 
 [node name="noteboard" type="Sprite2D" parent="PanelContainer" unique_id=1164775734]
-position = Vector2(581.00006, 389.00003)
-scale = Vector2(0.2948881, 0.33593515)
+position = Vector2(1075, 699)
+scale = Vector2(0.42195946, 0.48257256)
 texture = ExtResource("4_68vtp")
 
 [node name="logo" type="Sprite2D" parent="PanelContainer" unique_id=627134767]
-position = Vector2(558, 232.00002)
-scale = Vector2(0.09102186, 0.08369456)
+position = Vector2(1075, 462.00006)
+scale = Vector2(0.108010985, 0.1141129)
 texture = ExtResource("5_gvolf")
 
 [node name="pin" type="Sprite2D" parent="PanelContainer" unique_id=1920389424]
-position = Vector2(931, 152)
-scale = Vector2(0.058593757, 0.045711514)
+position = Vector2(1627, 316)
+scale = Vector2(0.105957046, 0.10928154)
 texture = ExtResource("6_csdst")
 
 [node name="pin2" type="Sprite2D" parent="PanelContainer" unique_id=8422431]
-position = Vector2(250, 145)
+position = Vector2(505.99997, 299.00006)
 rotation = -0.116937056
-scale = Vector2(0.05986125, 0.055296764)
+scale = Vector2(0.09937313, 0.122510076)
 texture = ExtResource("6_gvolf")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1430155953]
 custom_minimum_size = Vector2(150, 150)
 propagate_maximum_size = false
 layout_mode = 0
-offset_left = 235.0
-offset_top = 359.0
-offset_right = 889.0
-offset_bottom = 538.0
+offset_left = 563.0
+offset_top = 373.0
+offset_right = 1217.0
+offset_bottom = 552.0
 size_flags_vertical = 4
 size_flags_stretch_ratio = 0.16
 alignment = 1
@@ -70,10 +75,10 @@ alignment = 1
 [node name="startbutton" type="TextureButton" parent="." unique_id=929036310]
 custom_minimum_size = Vector2(150, 150)
 layout_mode = 0
-offset_left = 491.0
-offset_top = 334.0
-offset_right = 641.0
-offset_bottom = 484.0
+offset_left = 928.0
+offset_top = 625.0
+offset_right = 1133.0
+offset_bottom = 832.0
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = ExtResource("8_x55ar")
@@ -83,10 +88,10 @@ stretch_mode = 0
 [node name="optionsbutton" type="TextureButton" parent="." unique_id=1128636114]
 custom_minimum_size = Vector2(150, 150)
 layout_mode = 0
-offset_left = 233.0
-offset_top = 331.0
-offset_right = 383.0
-offset_bottom = 481.0
+offset_left = 561.0
+offset_top = 627.0
+offset_right = 769.0
+offset_bottom = 847.0
 size_flags_horizontal = 0
 size_flags_vertical = 4
 texture_normal = ExtResource("9_wdxbj")
@@ -96,10 +101,10 @@ stretch_mode = 0
 [node name="exitbutton" type="TextureButton" parent="." unique_id=1442704037]
 custom_minimum_size = Vector2(150, 150)
 layout_mode = 0
-offset_left = 758.0
-offset_top = 334.0
-offset_right = 908.0
-offset_bottom = 484.0
+offset_left = 1277.0
+offset_top = 638.0
+offset_right = 1487.0
+offset_bottom = 825.0
 size_flags_horizontal = 8
 size_flags_vertical = 4
 texture_normal = ExtResource("10_4oumy")

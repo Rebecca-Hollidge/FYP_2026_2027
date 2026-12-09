@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://c8tre8j2482q2"]
+
+[ext_resource type="Script" uid="uid://1r32bl3m2u61" path="res://bug_shelf.gd" id="1_rdkvv"]
+[ext_resource type="Texture2D" uid="uid://s4leoqq0tkk5" path="res://shelf.png" id="1_y0nmc"]
+[ext_resource type="Texture2D" uid="uid://njxx30jbxk2q" path="res://sweets-bowl.png" id="2_ucgtv"]
+[ext_resource type="Texture2D" uid="uid://bj1hu6nr0c8uv" path="res://tea-pot.png" id="3_rfp2a"]
+[ext_resource type="Texture2D" uid="uid://dt5k78xvnjqmj" path="res://fish-bowl.png" id="4_rdkvv"]
+[ext_resource type="Texture2D" uid="uid://cq81nnwaqu0ix" path="res://victoria-fish-bowl.png" id="5_rfp2a"]
+[ext_resource type="Texture2D" uid="uid://bpjlergerik1o" path="res://skull bug home.png" id="7_atvxk"]
+[ext_resource type="Texture2D" uid="uid://cr71tuj4d2cfu" path="res://lava lamp bug home.png" id="8_caxar"]
+[ext_resource type="Texture2D" uid="uid://cy6brtr641gmb" path="res://latern bug home.png" id="9_coqqv"]
+[ext_resource type="Texture2D" uid="uid://bbkiwuag44hcp" path="res://wateringcan bug home.png" id="10_jwrhm"]
+[ext_resource type="Texture2D" uid="uid://vd6uhppvphls" path="res://shoe bug home.png" id="11_5o862"]
+[ext_resource type="Texture2D" uid="uid://ccixeifpq3a2t" path="res://blue-arrow.png" id="12_coqqv"]
+[ext_resource type="Texture2D" uid="uid://bo0o0cuotnj6p" path="res://pink-arrow.png" id="13_jwrhm"]
+
+[node name="bug-shelf" type="Node2D" unique_id=637509468]
+position = Vector2(256, 256)
+script = ExtResource("1_rdkvv")
+
+[node name="PanelContainer" type="ScrollContainer" parent="." unique_id=137625131]
+offset_left = -400.0
+offset_top = -259.0
+offset_right = 2053.0
+offset_bottom = 3931.0
+scroll_vertical_custom_step = 4096.0
+horizontal_scroll_mode = 0
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer" unique_id=468111765]
+layout_mode = 2
+
+[node name="shelf" type="Sprite2D" parent="PanelContainer" unique_id=1231812073]
+position = Vector2(1208, 711)
+scale = Vector2(0.86347795, 1.2950231)
+texture = ExtResource("1_y0nmc")
+
+[node name="shelf2" type="Sprite2D" parent="PanelContainer" unique_id=1401854054]
+position = Vector2(1207, 2105)
+scale = Vector2(0.86347795, 1.2950231)
+texture = ExtResource("1_y0nmc")
+
+[node name="shelf3" type="Sprite2D" parent="PanelContainer" unique_id=2114460444]
+position = Vector2(1235, 3497)
+scale = Vector2(0.86347795, 1.2950231)
+texture = ExtResource("1_y0nmc")
+
+[node name="sweet-bowl" type="Sprite2D" parent="PanelContainer" unique_id=1665904586]
+position = Vector2(439.00003, 771)
+scale = Vector2(0.34106445, 0.33837894)
+texture = ExtResource("2_ucgtv")
+
+[node name="teapost-bowl" type="Sprite2D" parent="PanelContainer" unique_id=623826676]
+position = Vector2(1023, 747)
+scale = Vector2(0.29418945, 0.33764648)
+texture = ExtResource("3_rfp2a")
+
+[node name="fish-bowl" type="Sprite2D" parent="PanelContainer" unique_id=1637371181]
+position = Vector2(2052, 3641.9998)
+scale = Vector2(0.3630371, 0.34204108)
+texture = ExtResource("4_rdkvv")
+
+[node name="Vic-fish-bowls" type="Sprite2D" parent="PanelContainer" unique_id=1723325866]
+position = Vector2(458, 2208)
+scale = Vector2(0.3918457, 0.3527832)
+texture = ExtResource("5_rfp2a")
+
+[node name="skull terrarium" type="Sprite2D" parent="PanelContainer" unique_id=1569202958]
+position = Vector2(1392, 2218)
+scale = Vector2(0.3918457, 0.3527832)
+texture = ExtResource("7_atvxk")
+
+[node name="lava lamp terrarium" type="Sprite2D" parent="PanelContainer" unique_id=1064365328]
+position = Vector2(2119, 2198)
+scale = Vector2(0.3918457, 0.3527832)
+texture = ExtResource("8_caxar")
+
+[node name="gas lamp terrarium" type="Sprite2D" parent="PanelContainer" unique_id=1094810514]
+position = Vector2(451, 3615.0002)
+scale = Vector2(0.3918457, 0.3527832)
+texture = ExtResource("9_coqqv")
+
+[node name="watering can terrarium" type="Sprite2D" parent="PanelContainer" unique_id=1937056705]
+position = Vector2(1756.0001, 772)
+scale = Vector2(0.42144775, 0.45782468)
+texture = ExtResource("10_jwrhm")
+
+[node name="shoe terrarium" type="Sprite2D" parent="PanelContainer" unique_id=255100458]
+position = Vector2(1246, 3603)
+scale = Vector2(0.41168213, 0.39874265)
+texture = ExtResource("11_5o862")
+
+[node name="main-game-back" type="TextureButton" parent="." unique_id=268750586]
+offset_left = -334.0
+offset_top = -196.0
+offset_right = 4.0
+offset_bottom = 122.0
+texture_normal = ExtResource("12_coqqv")
+texture_hover = ExtResource("13_jwrhm")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1885989317]
+position = Vector2(814, 356)
+scale = Vector2(3.794723, 3.639528)
+zoom = Vector2(0.9, 0.9)
+
+[connection signal="pressed" from="main-game-back" to="." method="_on_maingameback_pressed"]

@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0t6cpqfg70dl"
-valid=false
+uid="uid://cy6brtr641gmb"
+path="res://.godot/imported/latern bug home.png-a91fd7d67d15498de693373e7f2b740b.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://Untitled_Artwork 12.png"
+source_file="res://latern bug home.png"
+dest_files=["res://.godot/imported/latern bug home.png-a91fd7d67d15498de693373e7f2b740b.ctex"]
 
 [params]
 

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://mlnmuqmotuan" path="res://menu_game.gd" id="1_uu7lm"]
 [ext_resource type="Texture2D" uid="uid://uit3nii3vapi" path="res://ART/settings-pinboard.png" id="1_whm0o"]
+[ext_resource type="Texture2D" uid="uid://tgbhh8o8rw3h" path="res://bubbles-background.png" id="2_14p42"]
 [ext_resource type="Texture2D" uid="uid://1yco6y4rkq5m" path="res://logo-background.png" id="3_5i625"]
 [ext_resource type="Texture2D" uid="uid://c83mi152sk8mt" path="res://leaf-purple.png" id="4_14p42"]
 [ext_resource type="Texture2D" uid="uid://bvd2nbjwsju8w" path="res://tape.png" id="5_5pnjr"]
@@ -25,40 +26,45 @@ script = ExtResource("1_uu7lm")
 layout_mode = 0
 offset_left = -3.0
 offset_top = -5.0
-offset_right = 1158.0
-offset_bottom = 653.0
+offset_right = 1634.0
+offset_bottom = 979.0
+
+[node name="background" type="Sprite2D" parent="PanelContainer" unique_id=621230823]
+position = Vector2(1079.75, 546)
+scale = Vector2(0.6210091, 0.44798383)
+texture = ExtResource("2_14p42")
 
 [node name="bulletboard" type="Sprite2D" parent="PanelContainer" unique_id=723995825]
-position = Vector2(558, 368)
-scale = Vector2(0.43066406, 0.38232422)
+position = Vector2(1018.87506, 525)
+scale = Vector2(0.67687994, 0.49035642)
 texture = ExtResource("1_whm0o")
 
 [node name="icon" type="Sprite2D" parent="PanelContainer" unique_id=1356796558]
-position = Vector2(564, 190)
+position = Vector2(1054, 291.00003)
 scale = Vector2(0.08276367, 0.082458496)
 texture = ExtResource("3_5i625")
 
 [node name="backing" type="Sprite2D" parent="PanelContainer" unique_id=1980168885]
-position = Vector2(575, 433.75)
-scale = Vector2(0.20590438, 0.20625)
+position = Vector2(1031.4609, 582.99994)
+scale = Vector2(0.2859402, 0.22610888)
 texture = ExtResource("4_14p42")
 
 [node name="sticker" type="Sprite2D" parent="PanelContainer" unique_id=357021885]
-position = Vector2(848.00006, 259)
+position = Vector2(1419, 414)
 scale = Vector2(0.054077145, 0.048461925)
 texture = ExtResource("5_5pnjr")
 
 [node name="sticker2" type="Sprite2D" parent="PanelContainer" unique_id=1748292365]
-position = Vector2(300, 508)
+position = Vector2(635, 671)
 scale = Vector2(0.054077145, 0.048461925)
 texture = ExtResource("5_5pnjr")
 
 [node name="back_menu" type="TextureButton" parent="." unique_id=1929635024]
 layout_mode = 0
-offset_left = 236.0
-offset_top = 97.0
-offset_right = 375.0
-offset_bottom = 188.0
+offset_left = 538.0
+offset_top = 198.0
+offset_right = 677.0
+offset_bottom = 289.0
 texture_normal = ExtResource("6_1j0as")
 texture_hover = ExtResource("7_20m0x")
 ignore_texture_size = true
@@ -66,10 +72,10 @@ stretch_mode = 0
 
 [node name="optionsbutton" type="TextureButton" parent="." unique_id=887573785]
 layout_mode = 0
-offset_left = 440.0
-offset_top = 327.0
-offset_right = 555.0
-offset_bottom = 440.0
+offset_left = 878.0
+offset_top = 487.0
+offset_right = 993.0
+offset_bottom = 600.0
 size_flags_horizontal = 0
 size_flags_vertical = 4
 texture_normal = ExtResource("8_bficj")
@@ -78,10 +84,10 @@ stretch_mode = 0
 
 [node name="exitbutton" type="TextureButton" parent="." unique_id=1426033120]
 layout_mode = 0
-offset_left = 711.0
-offset_top = 334.0
-offset_right = 823.0
-offset_bottom = 440.0
+offset_left = 1246.0
+offset_top = 492.0
+offset_right = 1358.0
+offset_bottom = 598.0
 size_flags_horizontal = 8
 size_flags_vertical = 4
 texture_normal = ExtResource("9_1apdn")
@@ -90,20 +96,20 @@ stretch_mode = 0
 
 [node name="main-menu-button" type="TextureButton" parent="." unique_id=1609944639]
 layout_mode = 0
-offset_left = 279.0
-offset_top = 314.0
-offset_right = 431.0
-offset_bottom = 453.0
+offset_left = 685.0
+offset_top = 476.0
+offset_right = 837.0
+offset_bottom = 615.0
 texture_normal = ExtResource("10_5i625")
 ignore_texture_size = true
 stretch_mode = 0
 
 [node name="save-button" type="TextureButton" parent="." unique_id=1656303260]
 layout_mode = 0
-offset_left = 551.0
-offset_top = 316.0
-offset_right = 711.0
-offset_bottom = 456.0
+offset_left = 1032.0
+offset_top = 474.0
+offset_right = 1192.0
+offset_bottom = 614.0
 texture_normal = ExtResource("11_14p42")
 ignore_texture_size = true
 stretch_mode = 0

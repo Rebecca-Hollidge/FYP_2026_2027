@@ -3,13 +3,71 @@
 [ext_resource type="Script" uid="uid://7fkb7bkb251m" path="res://main_game.gd" id="1_yx7mw"]
 [ext_resource type="Texture2D" uid="uid://cmmd6us40n00w" path="res://ART/background-green.png" id="2_6bm6p"]
 [ext_resource type="Texture2D" uid="uid://bgv2kpfsp2nup" path="res://char.png" id="2_ykeeq"]
-[ext_resource type="Script" uid="uid://csc40i7gewmb3" path="res://main_char.gd" id="4_6bm6p"]
+[ext_resource type="Script" uid="uid://csc40i7gewmb3" path="res://main_char.gd" id="4_02kkc"]
 [ext_resource type="Texture2D" uid="uid://bhf27yaibpqko" path="res://settings-pin.png" id="5_mf81u"]
 [ext_resource type="Texture2D" uid="uid://dmfo0vs1tdla1" path="res://files-icon.png" id="6_02kkc"]
 [ext_resource type="Texture2D" uid="uid://bb73mwf1hh6vu" path="res://bag-close.png" id="7_aomqu"]
 [ext_resource type="Texture2D" uid="uid://yy6182emm3gh" path="res://bag-open.png" id="8_krmtw"]
 [ext_resource type="Texture2D" uid="uid://b3fdjyfvey8jt" path="res://Untitled_Artwork 5.png" id="9_jgkyn"]
 [ext_resource type="Texture2D" uid="uid://cj3gai2y174p2" path="res://open-book.png" id="10_jgkyn"]
+[ext_resource type="Texture2D" uid="uid://5p7yded0yam6" path="res://study.png" id="10_mf81u"]
+[ext_resource type="Script" uid="uid://7suvel1slo8p" path="res://tree.gd" id="12_aomqu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_02kkc"]
+atlas = ExtResource("2_ykeeq")
+region = Rect2(0, 0, 620, 599)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aomqu"]
+atlas = ExtResource("2_ykeeq")
+region = Rect2(1860, 0, 620, 599)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_krmtw"]
+atlas = ExtResource("2_ykeeq")
+region = Rect2(1240, 0, 620, 599)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgkyn"]
+atlas = ExtResource("2_ykeeq")
+region = Rect2(620, 0, 620, 599)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8lw0q"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_02kkc")
+}],
+"loop": 1,
+"name": &"down_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aomqu")
+}],
+"loop": 1,
+"name": &"left_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_krmtw")
+}],
+"loop": 1,
+"name": &"right_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jgkyn")
+}],
+"loop": 1,
+"name": &"up_animation",
+"speed": 5.0
+}]
 
 [sub_resource type="Animation" id="Animation_ykeeq"]
 length = 0.001
@@ -56,6 +114,9 @@ tracks/0/keys = {
 "values": [3]
 }
 
+[sub_resource type="Animation" id="Animation_02kkc"]
+resource_name = "new_animation"
+
 [sub_resource type="Animation" id="Animation_2pltu"]
 resource_name = "right_animation"
 tracks/0/type = "value"
@@ -91,16 +152,24 @@ _data = {
 &"RESET": SubResource("Animation_ykeeq"),
 &"down_animation": SubResource("Animation_6bm6p"),
 &"left_animation": SubResource("Animation_dugkq"),
+&"new_animation": SubResource("Animation_02kkc"),
 &"right_animation": SubResource("Animation_2pltu"),
 &"up_animation": SubResource("Animation_f52ns")
 }
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0b45d"]
+size = Vector2(542.69727, 443.24768)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aomqu"]
+radius = 153.33334
+height = 576.6666
 
 [node name="main_game" type="Node2D" unique_id=1529661574]
 script = ExtResource("1_yx7mw")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1466871735]
-position = Vector2(575, 324.00003)
-scale = Vector2(0.3340935, 0.26451614)
+position = Vector2(662.7501, 407.00006)
+scale = Vector2(0.9947263, 0.76854837)
 texture = ExtResource("2_6bm6p")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=107731941]
@@ -110,49 +179,74 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="main_char" type="Sprite2D" parent="." unique_id=1421477713]
-position = Vector2(384, 319)
-scale = Vector2(0.1435484, 0.13501675)
-texture = ExtResource("2_ykeeq")
-hframes = 4
-frame = 2
-script = ExtResource("4_6bm6p")
+[node name="main_char" type="AnimatedSprite2D" parent="." unique_id=1449501432]
+position = Vector2(437.75, 369.78122)
+scale = Vector2(0.31693545, 0.3045701)
+sprite_frames = SubResource("SpriteFrames_8lw0q")
+animation = &"right_animation"
+script = ExtResource("4_02kkc")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="main_char" unique_id=1649754748]
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_l5ukw")
 speed_scale = -0.171
 
-[node name="options-menu-game" type="TextureButton" parent="." unique_id=1808464391]
-offset_left = 921.0
-offset_top = 5.0
-offset_right = 1074.0
-offset_bottom = 142.0
+[node name="Camera2D" type="Camera2D" parent="main_char" unique_id=446414278]
+position = Vector2(41.80664, 7.285034)
+scale = Vector2(11.611192, 11.031945)
+zoom = Vector2(0.8, 0.8)
+
+[node name="Area2D" type="Area2D" parent="main_char" unique_id=465513136]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="main_char/Area2D" unique_id=987773370]
+position = Vector2(19.720093, -20.623413)
+shape = SubResource("RectangleShape2D_0b45d")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=197845088]
+
+[node name="options-menu-game" type="TextureButton" parent="CanvasLayer" unique_id=1808464391]
+offset_left = 1893.0
+offset_top = 14.0
+offset_right = 2152.0
+offset_bottom = 257.0
 texture_normal = ExtResource("5_mf81u")
 texture_hover = ExtResource("6_02kkc")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="bug-bag" type="TextureButton" parent="." unique_id=1352959936]
-offset_left = 776.0
-offset_top = -20.0
-offset_right = 964.0
-offset_bottom = 175.0
+[node name="bug-bag" type="TextureButton" parent="CanvasLayer" unique_id=1352959936]
+offset_left = 1663.0
+offset_top = 3.0
+offset_right = 1970.0
+offset_bottom = 299.0
 texture_normal = ExtResource("7_aomqu")
 texture_hover = ExtResource("8_krmtw")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="bug-book" type="TextureButton" parent="." unique_id=1909382580]
-offset_left = 686.0
-offset_top = -5.0
-offset_right = 823.0
-offset_bottom = 126.0
+[node name="bug-book" type="TextureButton" parent="CanvasLayer" unique_id=1909382580]
+offset_left = 1476.0
+offset_top = 13.0
+offset_right = 1728.0
+offset_bottom = 240.0
 texture_normal = ExtResource("9_jgkyn")
 texture_hover = ExtResource("10_jgkyn")
 ignore_texture_size = true
 stretch_mode = 0
 
-[connection signal="pressed" from="options-menu-game" to="." method="_on_optionsmenugame_pressed"]
-[connection signal="pressed" from="bug-bag" to="." method="_on_bugbag_pressed"]
-[connection signal="pressed" from="bug-book" to="." method="_on_bugbook_pressed"]
+[node name="tree" type="Sprite2D" parent="." unique_id=569338158]
+position = Vector2(-9, 410.00003)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("10_mf81u")
+script = ExtResource("12_aomqu")
+
+[node name="Area2D" type="Area2D" parent="tree" unique_id=1625279525]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tree/Area2D" unique_id=1365709807]
+position = Vector2(-520, 836.6665)
+shape = SubResource("CapsuleShape2D_aomqu")
+
+[connection signal="pressed" from="CanvasLayer/options-menu-game" to="." method="_on_optionsmenugame_pressed"]
+[connection signal="pressed" from="CanvasLayer/bug-bag" to="." method="_on_bugbag_pressed"]
+[connection signal="pressed" from="CanvasLayer/bug-book" to="." method="_on_bugbook_pressed"]
+[connection signal="area_entered" from="tree/Area2D" to="tree" method="_on_area_2d_area_entered"]
